@@ -1,0 +1,35 @@
+/* src/styles/SearchBar.css */
+.search-bar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  margin-bottom: 30px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.city-input {
+  flex-grow: 1;
+  padding: 12px 15px;
+  border: none;
+  font-size: 1em;
+  outline: none;
+  border-radius: 8px 0 0 8px;
+}
+
+.ok-button {
+  background-color: #4facfe;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 0 8px 8px 0;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+.ok-button:hover {
+  background-color: #00f2fe;
+}

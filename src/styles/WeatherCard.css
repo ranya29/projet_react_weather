@@ -1,0 +1,56 @@
+/* src/styles/WeatherCard.css */
+.weather-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  color: #333;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  background: white; /* Default background */
+  transition: background-color 0.3s;
+}
+
+/* Dynamic styling (Step 5, Mini-activité) */
+.weather-card.clair {
+    background-color: #fceabb; /* Light yellow/sun-like */
+}
+
+.weather-card.pluie {
+    background-color: #c9e6ff; /* Light blue/rain-like */
+}
+/* End of dynamic styling */
+
+
+.city-temp {
+  display: flex;
+  flex-direction: column;
+}
+
+.city-name {
+  margin: 0;
+  font-size: 1.8em;
+  font-weight: 600;
+}
+
+.temperature {
+  margin: 5px 0 0 0;
+  font-size: 2.5em;
+  font-weight: 300;
+}
+
+.weather-details {
+  text-align: right;
+}
+
+.weather-icon-large {
+  font-size: 3em;
+  display: block;
+}
+
+.condition-text {
+  margin: 5px 0 0 0;
+  font-size: 1.2em;
+  font-weight: 500;
+}
